@@ -1,0 +1,141 @@
+.reports {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reports-header {
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+.reports-header h2 {
+  color: #111827;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.reports-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.report-stat-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+.report-stat-label {
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.report-stat-value {
+  color: #111827;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.report-stat-value.positive {
+  color: #10B981;
+}
+
+.report-stat-value.negative {
+  color: #EF4444;
+}
+
+.reports-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+}
+
+.report-chart-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+.chart-title {
+  color: #111827;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.detailed-report-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+  overflow-x: auto;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.report-table thead {
+  background-color: #F9FAFB;
+}
+
+.report-table th {
+  text-align: left;
+  padding: 12px;
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.report-table td {
+  padding: 12px;
+  color: #111827;
+  font-size: 14px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.report-table .profit {
+  color: #10B981;
+  font-weight: 600;
+}
+
+.report-table .loss {
+  color: #EF4444;
+  font-weight: 600;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6B7280;
+}
+
+@media (max-width: 768px) {
+  .reports-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .reports-charts {
+    grid-template-columns: 1fr;
+  }
+  
+  .report-stat-value {
+    font-size: 20px;
+  }
+}
+

@@ -1,0 +1,383 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 0;
+}
+
+/* BIST Endeks Grafik Bölümü */
+.bist-chart-section {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+.bist-chart-main {
+  flex: 1;
+}
+
+.bist-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.bist-title {
+  color: #111827;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.bist-price-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bist-price {
+  color: #111827;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.bist-change {
+  color: #6B7280;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.bist-change.positive {
+  color: #10B981;
+}
+
+.bist-change.negative {
+  color: #EF4444;
+}
+
+.bist-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.bist-stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bist-stat-label {
+  color: #6B7280;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.bist-stat-value {
+  color: #111827;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.bist-chart-container {
+  margin-top: 20px;
+}
+
+/* Popüler Endeksler Sidebar */
+.popular-indices-sidebar {
+  border-left: 1px solid #E5E7EB;
+  padding-left: 20px;
+}
+
+.popular-indices-title {
+  color: #111827;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.popular-indices-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.popular-index-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.popular-index-item:hover {
+  background-color: #F3F4F6;
+  border-color: #E5E7EB;
+}
+
+.popular-index-item.active {
+  background-color: #EFF6FF;
+  border-color: #1E3A8A;
+}
+
+.popular-index-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.popular-index-symbol {
+  color: #111827;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.popular-index-name {
+  color: #6B7280;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.popular-index-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.popular-index-value {
+  color: #111827;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.popular-index-change {
+  color: #6B7280;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.popular-index-change.positive {
+  color: #10B981;
+}
+
+.popular-index-change.negative {
+  color: #EF4444;
+}
+
+.loading-indices {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  color: #6B7280;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+.stat-card.primary {
+  border: 2px solid #1E3A8A;
+}
+
+.stat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.stat-label {
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.stat-value {
+  color: #111827;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.stat-value.debt {
+  color: #EF4444;
+}
+
+.stat-value.positive {
+  color: #10B981;
+}
+
+.stat-value.negative {
+  color: #EF4444;
+}
+
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+}
+
+.chart-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+.chart-title {
+  color: #111827;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.distribution-table-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #E5E7EB;
+}
+
+.distribution-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.distribution-table thead {
+  background-color: #F9FAFB;
+}
+
+.distribution-table th {
+  text-align: left;
+  padding: 12px;
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.distribution-table td {
+  padding: 12px;
+  color: #111827;
+  font-size: 14px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.percentage-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.percentage-fill {
+  height: 8px;
+  border-radius: 4px;
+  min-width: 4px;
+}
+
+.percentage-text {
+  color: #6B7280;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6B7280;
+}
+
+.empty-hint {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #9CA3AF;
+}
+
+@media (max-width: 1200px) {
+  .bist-chart-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .popular-indices-sidebar {
+    border-left: none;
+    border-top: 1px solid #E5E7EB;
+    padding-left: 0;
+    padding-top: 20px;
+    margin-top: 20px;
+  }
+  
+  .popular-indices-list {
+    max-height: 300px;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  
+  .popular-index-item {
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-charts {
+    grid-template-columns: 1fr;
+  }
+  
+  .stat-value {
+    font-size: 24px;
+  }
+  
+  .bist-chart-header {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .bist-stats {
+    width: 100%;
+  }
+  
+  .bist-price {
+    font-size: 24px;
+  }
+  
+  .popular-indices-list {
+    flex-direction: column;
+    max-height: 400px;
+  }
+}
+
